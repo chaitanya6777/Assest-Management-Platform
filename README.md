@@ -1,9 +1,4 @@
-# Integrated Asset Management Platform — Prototype Dashboard (OELP P143)
-
-**Department of Civil Engineering, Indian Institute of Technology (IIT) Palakkad**  
-**Project ID:** P143 — *Field Deployment and Validation of an Integrated Asset Management Platform*  
-**Team:** Chaitanya (`102301035`) & Chanakya (`102301027`)  
-**Faculty Mentor:** Dr. Ram V G
+# Integrated Asset Management Platform — Prototype Dashboard
 
 ---
 
